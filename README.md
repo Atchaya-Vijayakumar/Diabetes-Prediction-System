@@ -1,14 +1,14 @@
 # 🩺 Diabetes Prediction System
 
-An end-to-end Machine Learning web application that predicts the likelihood of diabetes based on patient health information using a trained Random Forest Classifier.
+An end-to-end **Machine Learning-based Diabetes Prediction System** that predicts the likelihood of diabetes based on patient health information using a trained Random Forest Classifier.
 
-The application uses Flask for the backend and HTML, CSS, and JavaScript for the frontend.
+The application is developed using Python and Flask, with an interactive frontend built using HTML, CSS, and JavaScript.
 
 ## 🚀 Project Overview
 
 The Diabetes Prediction System analyzes important health indicators and predicts whether a person is likely to have diabetes based on the information provided.
 
-The system uses a pre-trained Machine Learning model to generate predictions through a simple web interface.
+The system uses a pre-trained Machine Learning model to generate predictions through a simple and user-friendly web interface.
 
 ## ✨ Features
 
@@ -19,7 +19,7 @@ The system uses a pre-trained Machine Learning model to generate predictions thr
 - Prediction results with probability percentage.
 - Risk status visualization.
 - Data preprocessing and exploratory data analysis.
-- Model serialization using Joblib.
+- Model serialization and loading using Joblib.
 
 ## 🛠️ Technologies Used
 
@@ -37,7 +37,7 @@ The system uses a pre-trained Machine Learning model to generate predictions thr
 
 ## 📊 Dataset
 
-The project uses a Diabetes Prediction Dataset containing 100,000 records.
+The project uses a Diabetes Prediction Dataset containing **100,000 records**.
 
 ### Input Features
 
@@ -70,27 +70,26 @@ The model development process includes:
 7. Model evaluation.
 8. Model saving using Joblib.
 
-The trained model is stored in `Diabetes.pkl` and loaded by the Flask application for predictions.
+The trained model is stored in `Diabetes.pkl` and loaded by the Flask application to generate predictions.
 
 ## 📁 Project Structure
 
 ```text
-diabetics-prediction/
+Diabetes-Prediction-System/
 │
 ├── app.py
 ├── Diabetes.pkl
-├── diabetes.ipynb
-├── diabetes_prediction_dataset.csv
 ├── requirements.txt
+├── README.md
+├── .gitignore
 │
 ├── templates/
 │   └── index.html
 │
-├── static/
-│   ├── style.css
-│   └── script.js
-│
-└── README.md
+└── static/
+    ├── doctor.png
+    ├── style.css
+    └── script.js
 ```
 
 ## ⚙️ Installation and Setup
@@ -98,13 +97,13 @@ diabetics-prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Atchaya-Vijayakumar/Diabetes-Prediction-System.git
 ```
 
-### 2. Navigate to the Project Folder
+### 2. Navigate to the Project Directory
 
 ```bash
-cd diabetics-prediction
+cd Diabetes-Prediction-System
 ```
 
 ### 3. Create a Virtual Environment
@@ -115,7 +114,7 @@ python -m venv .venv
 
 ### 4. Activate the Virtual Environment
 
-Windows PowerShell:
+For Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -127,12 +126,6 @@ Windows PowerShell:
 pip install -r requirements.txt
 ```
 
-For compatibility with the saved model, use the Scikit-learn version used during model training:
-
-```bash
-pip install scikit-learn==1.4.2
-```
-
 ### 6. Run the Application
 
 ```bash
@@ -140,6 +133,8 @@ python app.py
 ```
 
 ### 7. Open in Browser
+
+Visit:
 
 ```text
 http://127.0.0.1:5000
@@ -149,10 +144,10 @@ http://127.0.0.1:5000
 
 1. Open the application in your browser.
 2. Enter the patient's health information.
-3. Select gender, hypertension, heart disease and smoking history.
-4. Enter age, BMI, HbA1c and blood glucose values.
-5. Click the Predict button.
-6. View the prediction result and probability.
+3. Select gender, hypertension, heart disease, and smoking history.
+4. Enter age, BMI, HbA1c level, and blood glucose level.
+5. Click the **Predict** button.
+6. View the prediction result and probability percentage.
 
 ## 📈 Future Improvements
 
@@ -161,7 +156,7 @@ http://127.0.0.1:5000
 - Add interactive model performance visualizations.
 - Improve prediction explanations.
 - Add downloadable prediction reports.
-- Implement a more advanced healthcare analytics dashboard.
+- Implement an advanced healthcare analytics dashboard.
 
 ## ⚠️ Disclaimer
 
@@ -175,8 +170,5 @@ The predictions are not medical diagnoses and should not replace professional me
 
 AI & Data Science Graduate
 
-Interested in Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
+Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI.
 
----
-
-⭐ If you find this project interesting, consider giving the repository a star!
